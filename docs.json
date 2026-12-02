@@ -2196,7 +2196,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>getMediaDevices</b>() <code>: Promise&lt;MediaDevices&gt;</code>",
+            "signature": "<code>static</code> NTgCalls.<b>getMediaDevices</b>() <code>: MediaDevices</code>",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nNTgCalls.getMediaDevices();"
@@ -2241,10 +2241,10 @@
           "id": "python",
           "label": "Python",
           "content": {
-            "signature": "NTgCalls.<b>get_media_info</b>() <code>-&gt; ntgcalls.MediaInfo</code>",
+            "signature": "<code>async</code> NTgCalls.<b>get_media_info</b>() <code>-&gt; ntgcalls.MediaInfo</code>",
             "example": {
               "language": "python",
-              "code": "from ntgcalls import NTgCalls\n\nNTgCalls.get_media_info(\n    path,\n    mode\n)"
+              "code": "from ntgcalls import NTgCalls\n\nawait NTgCalls.get_media_info(\n    path,\n    mode\n)"
             },
             "sections": [
               {
@@ -2300,7 +2300,7 @@
             "signature": "<code>static</code> NTgCalls.<b>getMediaInfo</b>() <code>: Promise&lt;MediaInfo&gt;</code>",
             "example": {
               "language": "javascript",
-              "code": "const { NTgCalls } = require('ntgcalls');\n\nNTgCalls.getMediaInfo(\n    path,\n    mode\n);"
+              "code": "const { NTgCalls } = require('ntgcalls');\n\nawait NTgCalls.getMediaInfo(\n    path,\n    mode\n);"
             },
             "sections": [
               {
@@ -2349,10 +2349,10 @@
           "id": "rust",
           "label": "Rust",
           "content": {
-            "signature": "<code>pub fn</code> NTgCalls::<b>get_media_info</b>() <code>-&gt; Result&lt;MediaInfo&gt;</code>",
+            "signature": "<code>pub async fn</code> NTgCalls::<b>get_media_info</b>() <code>-&gt; Result&lt;MediaInfo&gt;</code>",
             "example": {
               "language": "rust",
-              "code": "use ntgcalls::NTgCalls;\n\nNTgCalls::get_media_info(\n    path,\n    mode\n)?;"
+              "code": "use ntgcalls::NTgCalls;\n\nNTgCalls::get_media_info(\n    path,\n    mode\n).await?;"
             },
             "sections": [
               {
@@ -2420,7 +2420,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>getProtocol</b>() <code>: Promise&lt;Protocol&gt;</code>",
+            "signature": "<code>static</code> NTgCalls.<b>getProtocol</b>() <code>: Protocol</code>",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nNTgCalls.getProtocol();"
@@ -2673,7 +2673,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>ping</b>() <code>: Promise&lt;string&gt;</code>",
+            "signature": "<code>static</code> NTgCalls.<b>ping</b>() <code>: string</code>",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nNTgCalls.ping();"
@@ -13283,7 +13283,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onConnectionChange</b>()",
+            "signature": "NTgCalls.<b>onConnectionChange</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onConnectionChange((\n    chatId,\n    state\n) => {\n    // ...\n});"
@@ -13442,7 +13442,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onE2eFailure</b>()",
+            "signature": "NTgCalls.<b>onE2eFailure</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onE2eFailure((\n    chatId\n) => {\n    // ...\n});"
@@ -13597,7 +13597,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onE2eParticipants</b>()",
+            "signature": "NTgCalls.<b>onE2eParticipants</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onE2eParticipants((\n    chatId,\n    participants\n) => {\n    // ...\n});"
@@ -13780,7 +13780,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onFrames</b>()",
+            "signature": "NTgCalls.<b>onFrames</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onFrames((\n    chatId,\n    mode,\n    device,\n    frames\n) => {\n    // ...\n});"
@@ -13971,7 +13971,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onOutboundBlock</b>()",
+            "signature": "NTgCalls.<b>onOutboundBlock</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onOutboundBlock((\n    chatId,\n    block\n) => {\n    // ...\n});"
@@ -14138,7 +14138,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onRemoteSourceChange</b>()",
+            "signature": "NTgCalls.<b>onRemoteSourceChange</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onRemoteSourceChange((\n    chatId,\n    state\n) => {\n    // ...\n});"
@@ -14305,7 +14305,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onRequestBroadcastPart</b>()",
+            "signature": "NTgCalls.<b>onRequestBroadcastPart</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onRequestBroadcastPart((\n    chatId,\n    request\n) => {\n    // ...\n});"
@@ -14464,7 +14464,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onRequestBroadcastTimestamp</b>()",
+            "signature": "NTgCalls.<b>onRequestBroadcastTimestamp</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onRequestBroadcastTimestamp((\n    chatId\n) => {\n    // ...\n});"
@@ -14617,7 +14617,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onRequestParticipants</b>()",
+            "signature": "NTgCalls.<b>onRequestParticipants</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onRequestParticipants((\n    chatId,\n    request\n) => {\n    // ...\n});"
@@ -14781,7 +14781,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onSignalingData</b>()",
+            "signature": "NTgCalls.<b>onSignalingData</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onSignalingData((\n    chatId,\n    data\n) => {\n    // ...\n});"
@@ -14956,7 +14956,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onStreamEnd</b>()",
+            "signature": "NTgCalls.<b>onStreamEnd</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onStreamEnd((\n    chatId,\n    type,\n    device\n) => {\n    // ...\n});"
@@ -15135,7 +15135,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onSubchainRequest</b>()",
+            "signature": "NTgCalls.<b>onSubchainRequest</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onSubchainRequest((\n    chatId,\n    subchainRequest\n) => {\n    // ...\n});"
@@ -15302,7 +15302,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onUpdateEmojis</b>()",
+            "signature": "NTgCalls.<b>onUpdateEmojis</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onUpdateEmojis((\n    chatId,\n    emojis\n) => {\n    // ...\n});"
@@ -15469,7 +15469,7 @@
           "id": "node",
           "label": "Node.js",
           "content": {
-            "signature": "<code>static</code> NTgCalls.<b>onUpgrade</b>()",
+            "signature": "NTgCalls.<b>onUpgrade</b>()",
             "example": {
               "language": "javascript",
               "code": "const { NTgCalls } = require('ntgcalls');\n\nconst app = new NTgCalls();\n\napp.onUpgrade((\n    chatId,\n    state\n) => {\n    // ...\n});"
