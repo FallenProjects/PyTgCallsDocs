@@ -2150,6 +2150,82 @@
       ]
     },
     {
+      "id": "672e9af4c8bf631d",
+      "path": "/NTgCalls/Advanced Methods/Get GPUs.xml",
+      "title": "Get GPUs",
+      "library": "NTgCalls",
+      "kind": "method",
+      "url": "https://pytgcalls.github.io/NTgCalls/Advanced%20Methods/Get%20GPUs?ref=dev",
+      "languages": [
+        {
+          "id": "python",
+          "label": "Python",
+          "content": {
+            "signature": "<code>async</code> NTgCalls.<b>get_gpus</b>() <code>-&gt; list[ntgcalls.GpuInfo]</code>",
+            "example": {
+              "language": "python",
+              "code": "from ntgcalls import NTgCalls\n\nawait NTgCalls.get_gpus()"
+            }
+          }
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "content": {
+            "signature": "<code>ntg_result</code> <b>ntg_get_gpus</b>()",
+            "example": {
+              "language": "c",
+              "code": "#include \"ntgcalls.h\"\n\nntg_result result = ntg_get_gpus(\n    &out, &out_len\n);"
+            },
+            "sections": [
+              {
+                "title": "PARAMETERS",
+                "items": [
+                  {
+                    "name": "<b>out</b>: <code>ntg_gpu_info**</code>, <b>out_len</b>: <code>size_t*</code>",
+                    "description": "Out parameters that receive the result of the call and its length."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "node",
+          "label": "Node.js",
+          "content": {
+            "signature": "<code>static</code> NTgCalls.<b>getGpus</b>() <code>: Promise&lt;GpuInfo[]&gt;</code>",
+            "example": {
+              "language": "javascript",
+              "code": "const { NTgCalls } = require('ntgcalls');\n\nawait NTgCalls.getGpus();"
+            }
+          }
+        },
+        {
+          "id": "java",
+          "label": "Java",
+          "content": {
+            "signature": "<code>static</code> <code>java.util.List&lt;GpuInfo&gt;</code> NTgCalls.<b>getGpus</b>()",
+            "example": {
+              "language": "java",
+              "code": "import io.github.pytgcalls.NTgCalls;\n\nNTgCalls.getGpus();"
+            }
+          }
+        },
+        {
+          "id": "rust",
+          "label": "Rust",
+          "content": {
+            "signature": "<code>pub async fn</code> NTgCalls::<b>get_gpus</b>() <code>-&gt; Result&lt;Vec&lt;GpuInfo&gt;&gt;</code>",
+            "example": {
+              "language": "rust",
+              "code": "use ntgcalls::NTgCalls;\n\nNTgCalls::get_gpus().await?;"
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "2543b61be4f28b31",
       "path": "/NTgCalls/Advanced Methods/Get Media Devices.xml",
       "title": "Get Media Devices",
@@ -5023,6 +5099,131 @@
                   {
                     "name": "Format::<b>Flac</b>",
                     "description": "FLAC audio, lossless and compressed. Recordings are written at the requested sample rate."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "d2cf927f8d8fe22c",
+      "path": "/NTgCalls/Available Enums/HdrMapping.xml",
+      "title": "HdrMapping",
+      "library": "NTgCalls",
+      "kind": "enum",
+      "url": "https://pytgcalls.github.io/NTgCalls/Available%20Enums/HdrMapping?ref=dev",
+      "languages": [
+        {
+          "id": "python",
+          "label": "Python",
+          "content": {
+            "signature": "<code>enum</code> ntgcalls.<b>HdrMapping</b>",
+            "sections": [
+              {
+                "title": "ENUMERATION MEMBERS",
+                "items": [
+                  {
+                    "name": "HdrMapping.<b>AUTO</b>"
+                  },
+                  {
+                    "name": "HdrMapping.<b>CPU</b>"
+                  },
+                  {
+                    "name": "HdrMapping.<b>OFF</b>"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "content": {
+            "signature": "<code>enum</code> <b>ntg_hdr_mapping</b>",
+            "sections": [
+              {
+                "title": "ENUMERATION MEMBERS",
+                "items": [
+                  {
+                    "name": "<b>NTG_HDR_MAPPING_AUTO</b>"
+                  },
+                  {
+                    "name": "<b>NTG_HDR_MAPPING_CPU</b>"
+                  },
+                  {
+                    "name": "<b>NTG_HDR_MAPPING_OFF</b>"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "node",
+          "label": "Node.js",
+          "content": {
+            "signature": "<code>enum</code> <b>HdrMapping</b>",
+            "sections": [
+              {
+                "title": "ENUMERATION MEMBERS",
+                "items": [
+                  {
+                    "name": "HdrMapping.<b>AUTO</b>"
+                  },
+                  {
+                    "name": "HdrMapping.<b>CPU</b>"
+                  },
+                  {
+                    "name": "HdrMapping.<b>OFF</b>"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "java",
+          "label": "Java",
+          "content": {
+            "signature": "<code>enum</code> <b>HdrMapping</b>",
+            "sections": [
+              {
+                "title": "ENUMERATION MEMBERS",
+                "items": [
+                  {
+                    "name": "HdrMapping.<b>AUTO</b>"
+                  },
+                  {
+                    "name": "HdrMapping.<b>CPU</b>"
+                  },
+                  {
+                    "name": "HdrMapping.<b>OFF</b>"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "rust",
+          "label": "Rust",
+          "content": {
+            "signature": "<code>pub enum</code> <b>HdrMapping</b>",
+            "sections": [
+              {
+                "title": "ENUMERATION MEMBERS",
+                "items": [
+                  {
+                    "name": "HdrMapping::<b>Auto</b>"
+                  },
+                  {
+                    "name": "HdrMapping::<b>Cpu</b>"
+                  },
+                  {
+                    "name": "HdrMapping::<b>Off</b>"
                   }
                 ]
               }
@@ -7916,6 +8117,161 @@
       ]
     },
     {
+      "id": "bb742b0674c30d2a",
+      "path": "/NTgCalls/Available Types/GpuInfo.xml",
+      "title": "GpuInfo",
+      "library": "NTgCalls",
+      "kind": "type",
+      "url": "https://pytgcalls.github.io/NTgCalls/Available%20Types/GpuInfo?ref=dev",
+      "languages": [
+        {
+          "id": "python",
+          "label": "Python",
+          "content": {
+            "signature": "<code>class</code> ntgcalls.<b>GpuInfo</b>()",
+            "sections": [
+              {
+                "title": "PARAMETERS",
+                "items": [
+                  {
+                    "name": "<b>id</b>: <code>str</code>"
+                  },
+                  {
+                    "name": "<b>name</b>: <code>str</code>"
+                  },
+                  {
+                    "name": "<b>decoders</b>: <code>list[str]</code>"
+                  },
+                  {
+                    "name": "<b>encoders</b>: <code>list[str]</code>"
+                  },
+                  {
+                    "name": "<b>is_software</b>: <code>bool</code>"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "c",
+          "label": "C",
+          "content": {
+            "signature": "<code>struct</code> <b>ntg_gpu_info</b>",
+            "sections": [
+              {
+                "title": "PARAMETERS",
+                "items": [
+                  {
+                    "name": "<b>id</b>: <code>char*</code>"
+                  },
+                  {
+                    "name": "<b>name</b>: <code>char*</code>"
+                  },
+                  {
+                    "name": "<b>decoders</b>: <code>char**</code>, <b>decoders_len</b>: <code>size_t</code>"
+                  },
+                  {
+                    "name": "<b>encoders</b>: <code>char**</code>, <b>encoders_len</b>: <code>size_t</code>"
+                  },
+                  {
+                    "name": "<b>is_software</b>: <code>bool</code>"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "node",
+          "label": "Node.js",
+          "content": {
+            "signature": "<code>interface</code> <b>GpuInfo</b>",
+            "sections": [
+              {
+                "title": "PARAMETERS",
+                "items": [
+                  {
+                    "name": "<b>id</b>: <code>string</code>"
+                  },
+                  {
+                    "name": "<b>name</b>: <code>string</code>"
+                  },
+                  {
+                    "name": "<b>decoders</b>: <code>string[]</code>"
+                  },
+                  {
+                    "name": "<b>encoders</b>: <code>string[]</code>"
+                  },
+                  {
+                    "name": "<b>isSoftware</b>: <code>boolean</code>"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "java",
+          "label": "Java",
+          "content": {
+            "signature": "<code>class</code> <b>GpuInfo</b>",
+            "sections": [
+              {
+                "title": "PARAMETERS",
+                "items": [
+                  {
+                    "name": "<code>String</code> <b>id</b>"
+                  },
+                  {
+                    "name": "<code>String</code> <b>name</b>"
+                  },
+                  {
+                    "name": "<code>java.util.List&lt;String&gt;</code> <b>decoders</b>"
+                  },
+                  {
+                    "name": "<code>java.util.List&lt;String&gt;</code> <b>encoders</b>"
+                  },
+                  {
+                    "name": "<code>boolean</code> <b>is_software</b>"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "rust",
+          "label": "Rust",
+          "content": {
+            "signature": "<code>pub struct</code> <b>GpuInfo</b>",
+            "sections": [
+              {
+                "title": "PARAMETERS",
+                "items": [
+                  {
+                    "name": "<b>id</b>: <code>String</code>"
+                  },
+                  {
+                    "name": "<b>name</b>: <code>String</code>"
+                  },
+                  {
+                    "name": "<b>decoders</b>: <code>Vec&lt;String&gt;</code>"
+                  },
+                  {
+                    "name": "<b>encoders</b>: <code>Vec&lt;String&gt;</code>"
+                  },
+                  {
+                    "name": "<b>is_software</b>: <code>bool</code>"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
       "id": "92f5f71eefb3fd2b",
       "path": "/NTgCalls/Available Types/MediaDescription.xml",
       "title": "MediaDescription",
@@ -9945,6 +10301,15 @@
                   {
                     "name": "<b>format</b>: <code>Optional</code>[<code>ntgcalls.Format</code>]",
                     "description": "Format of the video read from the source or written to the destination, AUTO if not set. Ignored for devices and desktop capture. When reading, AUTO detects the container from the file itself, and H264 without B-frames, VP8, VP9 or AV1 is sent without re-encoding when it matches the negotiated codec, and re-encoded only when it doesn&#39;t, or briefly when a viewer needs a keyframe. H264 with B-frames, used by most phone and downloaded videos, is always re-encoded. When writing to a file, AUTO picks Matroska, WebM or MP4 from the extension and falls back to Matroska, which is also used for shell commands. I420 composes every participant into an animated grid at the given size and frame rate, while the other formats write a single participant as received and decode, compose and re-encode when there are more, which uses more CPU. External media always receives each participant separately."
+                  },
+                  {
+                    "name": "<b>decoder</b>: <code>Optional</code>[<code>str</code>]"
+                  },
+                  {
+                    "name": "<b>encoder</b>: <code>Optional</code>[<code>str</code>]"
+                  },
+                  {
+                    "name": "<b>hdr</b>: <code>Optional</code>[<code>ntgcalls.HdrMapping</code>]"
                   }
                 ]
               }
@@ -9987,6 +10352,15 @@
                   {
                     "name": "<b>format</b>: <code>ntg_format*</code>",
                     "description": "Format of the video read from the source or written to the destination, AUTO if not set. Ignored for devices and desktop capture. When reading, AUTO detects the container from the file itself, and H264 without B-frames, VP8, VP9 or AV1 is sent without re-encoding when it matches the negotiated codec, and re-encoded only when it doesn&#39;t, or briefly when a viewer needs a keyframe. H264 with B-frames, used by most phone and downloaded videos, is always re-encoded. When writing to a file, AUTO picks Matroska, WebM or MP4 from the extension and falls back to Matroska, which is also used for shell commands. I420 composes every participant into an animated grid at the given size and frame rate, while the other formats write a single participant as received and decode, compose and re-encode when there are more, which uses more CPU. External media always receives each participant separately."
+                  },
+                  {
+                    "name": "<b>decoder</b>: <code>char*</code>"
+                  },
+                  {
+                    "name": "<b>encoder</b>: <code>char*</code>"
+                  },
+                  {
+                    "name": "<b>hdr</b>: <code>ntg_hdr_mapping*</code>"
                   }
                 ]
               }
@@ -10029,6 +10403,15 @@
                   {
                     "name": "<b>format</b><code>?</code>: <code>Format</code>",
                     "description": "Format of the video read from the source or written to the destination, AUTO if not set. Ignored for devices and desktop capture. When reading, AUTO detects the container from the file itself, and H264 without B-frames, VP8, VP9 or AV1 is sent without re-encoding when it matches the negotiated codec, and re-encoded only when it doesn&#39;t, or briefly when a viewer needs a keyframe. H264 with B-frames, used by most phone and downloaded videos, is always re-encoded. When writing to a file, AUTO picks Matroska, WebM or MP4 from the extension and falls back to Matroska, which is also used for shell commands. I420 composes every participant into an animated grid at the given size and frame rate, while the other formats write a single participant as received and decode, compose and re-encode when there are more, which uses more CPU. External media always receives each participant separately."
+                  },
+                  {
+                    "name": "<b>decoder</b><code>?</code>: <code>string</code>"
+                  },
+                  {
+                    "name": "<b>encoder</b><code>?</code>: <code>string</code>"
+                  },
+                  {
+                    "name": "<b>hdr</b><code>?</code>: <code>HdrMapping</code>"
                   }
                 ]
               }
@@ -10071,6 +10454,15 @@
                   {
                     "name": "<code>Format</code> <b>format</b>",
                     "description": "Format of the video read from the source or written to the destination, AUTO if not set. Ignored for devices and desktop capture. When reading, AUTO detects the container from the file itself, and H264 without B-frames, VP8, VP9 or AV1 is sent without re-encoding when it matches the negotiated codec, and re-encoded only when it doesn&#39;t, or briefly when a viewer needs a keyframe. H264 with B-frames, used by most phone and downloaded videos, is always re-encoded. When writing to a file, AUTO picks Matroska, WebM or MP4 from the extension and falls back to Matroska, which is also used for shell commands. I420 composes every participant into an animated grid at the given size and frame rate, while the other formats write a single participant as received and decode, compose and re-encode when there are more, which uses more CPU. External media always receives each participant separately."
+                  },
+                  {
+                    "name": "<code>String</code> <b>decoder</b>"
+                  },
+                  {
+                    "name": "<code>String</code> <b>encoder</b>"
+                  },
+                  {
+                    "name": "<code>HdrMapping</code> <b>hdr</b>"
                   }
                 ]
               }
@@ -10113,6 +10505,15 @@
                   {
                     "name": "<b>format</b>: <code>Option&lt;Format&gt;</code>",
                     "description": "Format of the video read from the source or written to the destination, AUTO if not set. Ignored for devices and desktop capture. When reading, AUTO detects the container from the file itself, and H264 without B-frames, VP8, VP9 or AV1 is sent without re-encoding when it matches the negotiated codec, and re-encoded only when it doesn&#39;t, or briefly when a viewer needs a keyframe. H264 with B-frames, used by most phone and downloaded videos, is always re-encoded. When writing to a file, AUTO picks Matroska, WebM or MP4 from the extension and falls back to Matroska, which is also used for shell commands. I420 composes every participant into an animated grid at the given size and frame rate, while the other formats write a single participant as received and decode, compose and re-encode when there are more, which uses more CPU. External media always receives each participant separately."
+                  },
+                  {
+                    "name": "<b>decoder</b>: <code>Option&lt;String&gt;</code>"
+                  },
+                  {
+                    "name": "<b>encoder</b>: <code>Option&lt;String&gt;</code>"
+                  },
+                  {
+                    "name": "<b>hdr</b>: <code>Option&lt;HdrMapping&gt;</code>"
                   }
                 ]
               }
