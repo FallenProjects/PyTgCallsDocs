@@ -2155,6 +2155,8 @@
       "title": "Get GPUs",
       "library": "NTgCalls",
       "kind": "method",
+      "description": "This method lists the GPUs that can decode or encode video, followed by the CPU, so each video can choose where it is processed through the <code>decoder</code> and <code>encoder</code> of <a href=\"https://pytgcalls.github.io/NTgCalls/Available%20Types/VideoDescription?ref=dev\">VideoDescription</a>.",
+      "preview": "This method lists the GPUs that can decode or encode video, followed by the CPU, so each video can choose where it is processed through the decoder and encoder of VideoDescription.",
       "url": "https://pytgcalls.github.io/NTgCalls/Advanced%20Methods/Get%20GPUs?ref=dev",
       "languages": [
         {
@@ -5113,6 +5115,8 @@
       "title": "HdrMapping",
       "library": "NTgCalls",
       "kind": "enum",
+      "description": "Enumeration of the ways an HDR video is converted to the SDR colors sent in the call.",
+      "preview": "Enumeration of the ways an HDR video is converted to the SDR colors sent in the call.",
       "url": "https://pytgcalls.github.io/NTgCalls/Available%20Enums/HdrMapping?ref=dev",
       "languages": [
         {
@@ -5125,13 +5129,16 @@
                 "title": "ENUMERATION MEMBERS",
                 "items": [
                   {
-                    "name": "HdrMapping.<b>AUTO</b>"
+                    "name": "HdrMapping.<b>AUTO</b>",
+                    "description": "Default. Maps the colors on the GPU, with libplacebo on Linux and Windows and VideoToolbox on macOS, and on the CPU when no GPU can do it."
                   },
                   {
-                    "name": "HdrMapping.<b>CPU</b>"
+                    "name": "HdrMapping.<b>CPU</b>",
+                    "description": "Maps the colors on the CPU, which can be faster than older GPUs on 4K video."
                   },
                   {
-                    "name": "HdrMapping.<b>OFF</b>"
+                    "name": "HdrMapping.<b>OFF</b>",
+                    "description": "Sends the HDR colors as they are, without converting them. The lightest choice, but the video looks washed out."
                   }
                 ]
               }
@@ -5148,13 +5155,16 @@
                 "title": "ENUMERATION MEMBERS",
                 "items": [
                   {
-                    "name": "<b>NTG_HDR_MAPPING_AUTO</b>"
+                    "name": "<b>NTG_HDR_MAPPING_AUTO</b>",
+                    "description": "Default. Maps the colors on the GPU, with libplacebo on Linux and Windows and VideoToolbox on macOS, and on the CPU when no GPU can do it."
                   },
                   {
-                    "name": "<b>NTG_HDR_MAPPING_CPU</b>"
+                    "name": "<b>NTG_HDR_MAPPING_CPU</b>",
+                    "description": "Maps the colors on the CPU, which can be faster than older GPUs on 4K video."
                   },
                   {
-                    "name": "<b>NTG_HDR_MAPPING_OFF</b>"
+                    "name": "<b>NTG_HDR_MAPPING_OFF</b>",
+                    "description": "Sends the HDR colors as they are, without converting them. The lightest choice, but the video looks washed out."
                   }
                 ]
               }
@@ -5171,13 +5181,16 @@
                 "title": "ENUMERATION MEMBERS",
                 "items": [
                   {
-                    "name": "HdrMapping.<b>AUTO</b>"
+                    "name": "HdrMapping.<b>AUTO</b>",
+                    "description": "Default. Maps the colors on the GPU, with libplacebo on Linux and Windows and VideoToolbox on macOS, and on the CPU when no GPU can do it."
                   },
                   {
-                    "name": "HdrMapping.<b>CPU</b>"
+                    "name": "HdrMapping.<b>CPU</b>",
+                    "description": "Maps the colors on the CPU, which can be faster than older GPUs on 4K video."
                   },
                   {
-                    "name": "HdrMapping.<b>OFF</b>"
+                    "name": "HdrMapping.<b>OFF</b>",
+                    "description": "Sends the HDR colors as they are, without converting them. The lightest choice, but the video looks washed out."
                   }
                 ]
               }
@@ -5194,13 +5207,16 @@
                 "title": "ENUMERATION MEMBERS",
                 "items": [
                   {
-                    "name": "HdrMapping.<b>AUTO</b>"
+                    "name": "HdrMapping.<b>AUTO</b>",
+                    "description": "Default. Maps the colors on the GPU, with libplacebo on Linux and Windows and VideoToolbox on macOS, and on the CPU when no GPU can do it."
                   },
                   {
-                    "name": "HdrMapping.<b>CPU</b>"
+                    "name": "HdrMapping.<b>CPU</b>",
+                    "description": "Maps the colors on the CPU, which can be faster than older GPUs on 4K video."
                   },
                   {
-                    "name": "HdrMapping.<b>OFF</b>"
+                    "name": "HdrMapping.<b>OFF</b>",
+                    "description": "Sends the HDR colors as they are, without converting them. The lightest choice, but the video looks washed out."
                   }
                 ]
               }
@@ -5217,13 +5233,16 @@
                 "title": "ENUMERATION MEMBERS",
                 "items": [
                   {
-                    "name": "HdrMapping::<b>Auto</b>"
+                    "name": "HdrMapping::<b>Auto</b>",
+                    "description": "Default. Maps the colors on the GPU, with libplacebo on Linux and Windows and VideoToolbox on macOS, and on the CPU when no GPU can do it."
                   },
                   {
-                    "name": "HdrMapping::<b>Cpu</b>"
+                    "name": "HdrMapping::<b>Cpu</b>",
+                    "description": "Maps the colors on the CPU, which can be faster than older GPUs on 4K video."
                   },
                   {
-                    "name": "HdrMapping::<b>Off</b>"
+                    "name": "HdrMapping::<b>Off</b>",
+                    "description": "Sends the HDR colors as they are, without converting them. The lightest choice, but the video looks washed out."
                   }
                 ]
               }
@@ -8122,6 +8141,8 @@
       "title": "GpuInfo",
       "library": "NTgCalls",
       "kind": "type",
+      "description": "A GPU, or the CPU, with the video codecs it can decode and encode.",
+      "preview": "A GPU, or the CPU, with the video codecs it can decode and encode.",
       "url": "https://pytgcalls.github.io/NTgCalls/Available%20Types/GpuInfo?ref=dev",
       "languages": [
         {
@@ -8134,19 +8155,24 @@
                 "title": "PARAMETERS",
                 "items": [
                   {
-                    "name": "<b>id</b>: <code>str</code>"
+                    "name": "<b>id</b>: <code>str</code>",
+                    "description": "Stable identifier made of the hardware API and the adapter index, like <code>cuda:0</code> or <code>vaapi:1</code>, or <code>software</code> for the CPU. Pass it as <code>decoder</code> or <code>encoder</code> to use this device."
                   },
                   {
-                    "name": "<b>name</b>: <code>str</code>"
+                    "name": "<b>name</b>: <code>str</code>",
+                    "description": "Human readable name of the GPU or of the CPU."
                   },
                   {
-                    "name": "<b>decoders</b>: <code>list[str]</code>"
+                    "name": "<b>decoders</b>: <code>list[str]</code>",
+                    "description": "Codecs this device can decode, like <code>H264</code>, <code>H265</code>, <code>AV1</code>, <code>VP8</code> and <code>VP9</code>."
                   },
                   {
-                    "name": "<b>encoders</b>: <code>list[str]</code>"
+                    "name": "<b>encoders</b>: <code>list[str]</code>",
+                    "description": "Codecs this device can encode."
                   },
                   {
-                    "name": "<b>is_software</b>: <code>bool</code>"
+                    "name": "<b>is_software</b>: <code>bool</code>",
+                    "description": "True for the CPU entry, which is always listed last."
                   }
                 ]
               }
@@ -8163,19 +8189,24 @@
                 "title": "PARAMETERS",
                 "items": [
                   {
-                    "name": "<b>id</b>: <code>char*</code>"
+                    "name": "<b>id</b>: <code>char*</code>",
+                    "description": "Stable identifier made of the hardware API and the adapter index, like <code>cuda:0</code> or <code>vaapi:1</code>, or <code>software</code> for the CPU. Pass it as <code>decoder</code> or <code>encoder</code> to use this device."
                   },
                   {
-                    "name": "<b>name</b>: <code>char*</code>"
+                    "name": "<b>name</b>: <code>char*</code>",
+                    "description": "Human readable name of the GPU or of the CPU."
                   },
                   {
-                    "name": "<b>decoders</b>: <code>char**</code>, <b>decoders_len</b>: <code>size_t</code>"
+                    "name": "<b>decoders</b>: <code>char**</code>, <b>decoders_len</b>: <code>size_t</code>",
+                    "description": "Codecs this device can decode, like <code>H264</code>, <code>H265</code>, <code>AV1</code>, <code>VP8</code> and <code>VP9</code>."
                   },
                   {
-                    "name": "<b>encoders</b>: <code>char**</code>, <b>encoders_len</b>: <code>size_t</code>"
+                    "name": "<b>encoders</b>: <code>char**</code>, <b>encoders_len</b>: <code>size_t</code>",
+                    "description": "Codecs this device can encode."
                   },
                   {
-                    "name": "<b>is_software</b>: <code>bool</code>"
+                    "name": "<b>is_software</b>: <code>bool</code>",
+                    "description": "True for the CPU entry, which is always listed last."
                   }
                 ]
               }
@@ -8192,19 +8223,24 @@
                 "title": "PARAMETERS",
                 "items": [
                   {
-                    "name": "<b>id</b>: <code>string</code>"
+                    "name": "<b>id</b>: <code>string</code>",
+                    "description": "Stable identifier made of the hardware API and the adapter index, like <code>cuda:0</code> or <code>vaapi:1</code>, or <code>software</code> for the CPU. Pass it as <code>decoder</code> or <code>encoder</code> to use this device."
                   },
                   {
-                    "name": "<b>name</b>: <code>string</code>"
+                    "name": "<b>name</b>: <code>string</code>",
+                    "description": "Human readable name of the GPU or of the CPU."
                   },
                   {
-                    "name": "<b>decoders</b>: <code>string[]</code>"
+                    "name": "<b>decoders</b>: <code>string[]</code>",
+                    "description": "Codecs this device can decode, like <code>H264</code>, <code>H265</code>, <code>AV1</code>, <code>VP8</code> and <code>VP9</code>."
                   },
                   {
-                    "name": "<b>encoders</b>: <code>string[]</code>"
+                    "name": "<b>encoders</b>: <code>string[]</code>",
+                    "description": "Codecs this device can encode."
                   },
                   {
-                    "name": "<b>isSoftware</b>: <code>boolean</code>"
+                    "name": "<b>isSoftware</b>: <code>boolean</code>",
+                    "description": "True for the CPU entry, which is always listed last."
                   }
                 ]
               }
@@ -8221,19 +8257,24 @@
                 "title": "PARAMETERS",
                 "items": [
                   {
-                    "name": "<code>String</code> <b>id</b>"
+                    "name": "<code>String</code> <b>id</b>",
+                    "description": "Stable identifier made of the hardware API and the adapter index, like <code>cuda:0</code> or <code>vaapi:1</code>, or <code>software</code> for the CPU. Pass it as <code>decoder</code> or <code>encoder</code> to use this device."
                   },
                   {
-                    "name": "<code>String</code> <b>name</b>"
+                    "name": "<code>String</code> <b>name</b>",
+                    "description": "Human readable name of the GPU or of the CPU."
                   },
                   {
-                    "name": "<code>java.util.List&lt;String&gt;</code> <b>decoders</b>"
+                    "name": "<code>java.util.List&lt;String&gt;</code> <b>decoders</b>",
+                    "description": "Codecs this device can decode, like <code>H264</code>, <code>H265</code>, <code>AV1</code>, <code>VP8</code> and <code>VP9</code>."
                   },
                   {
-                    "name": "<code>java.util.List&lt;String&gt;</code> <b>encoders</b>"
+                    "name": "<code>java.util.List&lt;String&gt;</code> <b>encoders</b>",
+                    "description": "Codecs this device can encode."
                   },
                   {
-                    "name": "<code>boolean</code> <b>is_software</b>"
+                    "name": "<code>boolean</code> <b>is_software</b>",
+                    "description": "True for the CPU entry, which is always listed last."
                   }
                 ]
               }
@@ -8250,19 +8291,24 @@
                 "title": "PARAMETERS",
                 "items": [
                   {
-                    "name": "<b>id</b>: <code>String</code>"
+                    "name": "<b>id</b>: <code>String</code>",
+                    "description": "Stable identifier made of the hardware API and the adapter index, like <code>cuda:0</code> or <code>vaapi:1</code>, or <code>software</code> for the CPU. Pass it as <code>decoder</code> or <code>encoder</code> to use this device."
                   },
                   {
-                    "name": "<b>name</b>: <code>String</code>"
+                    "name": "<b>name</b>: <code>String</code>",
+                    "description": "Human readable name of the GPU or of the CPU."
                   },
                   {
-                    "name": "<b>decoders</b>: <code>Vec&lt;String&gt;</code>"
+                    "name": "<b>decoders</b>: <code>Vec&lt;String&gt;</code>",
+                    "description": "Codecs this device can decode, like <code>H264</code>, <code>H265</code>, <code>AV1</code>, <code>VP8</code> and <code>VP9</code>."
                   },
                   {
-                    "name": "<b>encoders</b>: <code>Vec&lt;String&gt;</code>"
+                    "name": "<b>encoders</b>: <code>Vec&lt;String&gt;</code>",
+                    "description": "Codecs this device can encode."
                   },
                   {
-                    "name": "<b>is_software</b>: <code>bool</code>"
+                    "name": "<b>is_software</b>: <code>bool</code>",
+                    "description": "True for the CPU entry, which is always listed last."
                   }
                 ]
               }
@@ -10303,16 +10349,20 @@
                     "description": "Format of the video read from the source or written to the destination, AUTO if not set. Ignored for devices and desktop capture. When reading, AUTO detects the container from the file itself, and H264 without B-frames, VP8, VP9 or AV1 is sent without re-encoding when it matches the negotiated codec, and re-encoded only when it doesn&#39;t, or briefly when a viewer needs a keyframe. H264 with B-frames, used by most phone and downloaded videos, is always re-encoded. When writing to a file, AUTO picks Matroska, WebM or MP4 from the extension and falls back to Matroska, which is also used for shell commands. I420 composes every participant into an animated grid at the given size and frame rate, while the other formats write a single participant as received and decode, compose and re-encode when there are more, which uses more CPU. External media always receives each participant separately."
                   },
                   {
-                    "name": "<b>decoder</b>: <code>Optional</code>[<code>str</code>]"
+                    "name": "<b>decoder</b>: <code>Optional</code>[<code>str</code>]",
+                    "description": "Where the video is decoded: the <code>id</code> of a GPU from get_gpus(), <code>software</code> for the CPU, or None to let NTgCalls choose. A missing or failing GPU logs a warning and falls back to the automatic choice."
                   },
                   {
-                    "name": "<b>encoder</b>: <code>Optional</code>[<code>str</code>]"
+                    "name": "<b>encoder</b>: <code>Optional</code>[<code>str</code>]",
+                    "description": "Where the video is encoded, with the same values as <code>decoder</code>. Decoding and encoding on the same GPU keeps the frames in video memory, using different ones copies each frame through RAM."
                   },
                   {
-                    "name": "<b>hdr</b>: <code>Optional</code>[<code>ntgcalls.HdrMapping</code>]"
+                    "name": "<b>hdr</b>: <code>Optional</code>[<code>ntgcalls.HdrMapping</code>]",
+                    "description": "How an HDR video is converted to the SDR colors sent in the call. None behaves as <code>AUTO</code>."
                   },
                   {
-                    "name": "<b>adaptive_fps</b>: <code>Optional</code>[<code>bool</code>]"
+                    "name": "<b>adaptive_fps</b>: <code>Optional</code>[<code>bool</code>]",
+                    "description": "When a video has to be re-encoded and the bandwidth is too low for its resolution, lowers the resolution, down to a quarter, and then the frame rate, so each frame keeps enough detail instead of breaking into blocks, and raises them again when the bandwidth returns. On by default, None behaves as True, False keeps the requested resolution and frame rate."
                   }
                 ]
               }
@@ -10357,16 +10407,20 @@
                     "description": "Format of the video read from the source or written to the destination, AUTO if not set. Ignored for devices and desktop capture. When reading, AUTO detects the container from the file itself, and H264 without B-frames, VP8, VP9 or AV1 is sent without re-encoding when it matches the negotiated codec, and re-encoded only when it doesn&#39;t, or briefly when a viewer needs a keyframe. H264 with B-frames, used by most phone and downloaded videos, is always re-encoded. When writing to a file, AUTO picks Matroska, WebM or MP4 from the extension and falls back to Matroska, which is also used for shell commands. I420 composes every participant into an animated grid at the given size and frame rate, while the other formats write a single participant as received and decode, compose and re-encode when there are more, which uses more CPU. External media always receives each participant separately."
                   },
                   {
-                    "name": "<b>decoder</b>: <code>char*</code>"
+                    "name": "<b>decoder</b>: <code>char*</code>",
+                    "description": "Where the video is decoded: the <code>id</code> of a GPU from get_gpus(), <code>software</code> for the CPU, or None to let NTgCalls choose. A missing or failing GPU logs a warning and falls back to the automatic choice."
                   },
                   {
-                    "name": "<b>encoder</b>: <code>char*</code>"
+                    "name": "<b>encoder</b>: <code>char*</code>",
+                    "description": "Where the video is encoded, with the same values as <code>decoder</code>. Decoding and encoding on the same GPU keeps the frames in video memory, using different ones copies each frame through RAM."
                   },
                   {
-                    "name": "<b>hdr</b>: <code>ntg_hdr_mapping*</code>"
+                    "name": "<b>hdr</b>: <code>ntg_hdr_mapping*</code>",
+                    "description": "How an HDR video is converted to the SDR colors sent in the call. None behaves as <code>AUTO</code>."
                   },
                   {
-                    "name": "<b>adaptive_fps</b>: <code>bool*</code>"
+                    "name": "<b>adaptive_fps</b>: <code>bool*</code>",
+                    "description": "When a video has to be re-encoded and the bandwidth is too low for its resolution, lowers the resolution, down to a quarter, and then the frame rate, so each frame keeps enough detail instead of breaking into blocks, and raises them again when the bandwidth returns. On by default, None behaves as True, False keeps the requested resolution and frame rate."
                   }
                 ]
               }
@@ -10411,16 +10465,20 @@
                     "description": "Format of the video read from the source or written to the destination, AUTO if not set. Ignored for devices and desktop capture. When reading, AUTO detects the container from the file itself, and H264 without B-frames, VP8, VP9 or AV1 is sent without re-encoding when it matches the negotiated codec, and re-encoded only when it doesn&#39;t, or briefly when a viewer needs a keyframe. H264 with B-frames, used by most phone and downloaded videos, is always re-encoded. When writing to a file, AUTO picks Matroska, WebM or MP4 from the extension and falls back to Matroska, which is also used for shell commands. I420 composes every participant into an animated grid at the given size and frame rate, while the other formats write a single participant as received and decode, compose and re-encode when there are more, which uses more CPU. External media always receives each participant separately."
                   },
                   {
-                    "name": "<b>decoder</b><code>?</code>: <code>string</code>"
+                    "name": "<b>decoder</b><code>?</code>: <code>string</code>",
+                    "description": "Where the video is decoded: the <code>id</code> of a GPU from get_gpus(), <code>software</code> for the CPU, or None to let NTgCalls choose. A missing or failing GPU logs a warning and falls back to the automatic choice."
                   },
                   {
-                    "name": "<b>encoder</b><code>?</code>: <code>string</code>"
+                    "name": "<b>encoder</b><code>?</code>: <code>string</code>",
+                    "description": "Where the video is encoded, with the same values as <code>decoder</code>. Decoding and encoding on the same GPU keeps the frames in video memory, using different ones copies each frame through RAM."
                   },
                   {
-                    "name": "<b>hdr</b><code>?</code>: <code>HdrMapping</code>"
+                    "name": "<b>hdr</b><code>?</code>: <code>HdrMapping</code>",
+                    "description": "How an HDR video is converted to the SDR colors sent in the call. None behaves as <code>AUTO</code>."
                   },
                   {
-                    "name": "<b>adaptiveFps</b><code>?</code>: <code>boolean</code>"
+                    "name": "<b>adaptiveFps</b><code>?</code>: <code>boolean</code>",
+                    "description": "When a video has to be re-encoded and the bandwidth is too low for its resolution, lowers the resolution, down to a quarter, and then the frame rate, so each frame keeps enough detail instead of breaking into blocks, and raises them again when the bandwidth returns. On by default, None behaves as True, False keeps the requested resolution and frame rate."
                   }
                 ]
               }
@@ -10465,16 +10523,20 @@
                     "description": "Format of the video read from the source or written to the destination, AUTO if not set. Ignored for devices and desktop capture. When reading, AUTO detects the container from the file itself, and H264 without B-frames, VP8, VP9 or AV1 is sent without re-encoding when it matches the negotiated codec, and re-encoded only when it doesn&#39;t, or briefly when a viewer needs a keyframe. H264 with B-frames, used by most phone and downloaded videos, is always re-encoded. When writing to a file, AUTO picks Matroska, WebM or MP4 from the extension and falls back to Matroska, which is also used for shell commands. I420 composes every participant into an animated grid at the given size and frame rate, while the other formats write a single participant as received and decode, compose and re-encode when there are more, which uses more CPU. External media always receives each participant separately."
                   },
                   {
-                    "name": "<code>String</code> <b>decoder</b>"
+                    "name": "<code>String</code> <b>decoder</b>",
+                    "description": "Where the video is decoded: the <code>id</code> of a GPU from get_gpus(), <code>software</code> for the CPU, or None to let NTgCalls choose. A missing or failing GPU logs a warning and falls back to the automatic choice."
                   },
                   {
-                    "name": "<code>String</code> <b>encoder</b>"
+                    "name": "<code>String</code> <b>encoder</b>",
+                    "description": "Where the video is encoded, with the same values as <code>decoder</code>. Decoding and encoding on the same GPU keeps the frames in video memory, using different ones copies each frame through RAM."
                   },
                   {
-                    "name": "<code>HdrMapping</code> <b>hdr</b>"
+                    "name": "<code>HdrMapping</code> <b>hdr</b>",
+                    "description": "How an HDR video is converted to the SDR colors sent in the call. None behaves as <code>AUTO</code>."
                   },
                   {
-                    "name": "<code>Boolean</code> <b>adaptive_fps</b>"
+                    "name": "<code>Boolean</code> <b>adaptive_fps</b>",
+                    "description": "When a video has to be re-encoded and the bandwidth is too low for its resolution, lowers the resolution, down to a quarter, and then the frame rate, so each frame keeps enough detail instead of breaking into blocks, and raises them again when the bandwidth returns. On by default, None behaves as True, False keeps the requested resolution and frame rate."
                   }
                 ]
               }
@@ -10519,16 +10581,20 @@
                     "description": "Format of the video read from the source or written to the destination, AUTO if not set. Ignored for devices and desktop capture. When reading, AUTO detects the container from the file itself, and H264 without B-frames, VP8, VP9 or AV1 is sent without re-encoding when it matches the negotiated codec, and re-encoded only when it doesn&#39;t, or briefly when a viewer needs a keyframe. H264 with B-frames, used by most phone and downloaded videos, is always re-encoded. When writing to a file, AUTO picks Matroska, WebM or MP4 from the extension and falls back to Matroska, which is also used for shell commands. I420 composes every participant into an animated grid at the given size and frame rate, while the other formats write a single participant as received and decode, compose and re-encode when there are more, which uses more CPU. External media always receives each participant separately."
                   },
                   {
-                    "name": "<b>decoder</b>: <code>Option&lt;String&gt;</code>"
+                    "name": "<b>decoder</b>: <code>Option&lt;String&gt;</code>",
+                    "description": "Where the video is decoded: the <code>id</code> of a GPU from get_gpus(), <code>software</code> for the CPU, or None to let NTgCalls choose. A missing or failing GPU logs a warning and falls back to the automatic choice."
                   },
                   {
-                    "name": "<b>encoder</b>: <code>Option&lt;String&gt;</code>"
+                    "name": "<b>encoder</b>: <code>Option&lt;String&gt;</code>",
+                    "description": "Where the video is encoded, with the same values as <code>decoder</code>. Decoding and encoding on the same GPU keeps the frames in video memory, using different ones copies each frame through RAM."
                   },
                   {
-                    "name": "<b>hdr</b>: <code>Option&lt;HdrMapping&gt;</code>"
+                    "name": "<b>hdr</b>: <code>Option&lt;HdrMapping&gt;</code>",
+                    "description": "How an HDR video is converted to the SDR colors sent in the call. None behaves as <code>AUTO</code>."
                   },
                   {
-                    "name": "<b>adaptive_fps</b>: <code>Option&lt;bool&gt;</code>"
+                    "name": "<b>adaptive_fps</b>: <code>Option&lt;bool&gt;</code>",
+                    "description": "When a video has to be re-encoded and the bandwidth is too low for its resolution, lowers the resolution, down to a quarter, and then the frame rate, so each frame keeps enough detail instead of breaking into blocks, and raises them again when the bandwidth returns. On by default, None behaves as True, False keeps the requested resolution and frame rate."
                   }
                 ]
               }
@@ -18087,7 +18153,8 @@
                 "description": "Endpoint of the source."
               },
               {
-                "name": "<b>sources</b> <code>-&gt; list[</code><a href=\"https://pytgcalls.github.io/NTgCalls/Available%20Types/SsrcGroup?ref=dev\">ntgcalls.SsrcGroup</a><code>]</code>"
+                "name": "<b>sources</b> <code>-&gt; list[</code><a href=\"https://pytgcalls.github.io/NTgCalls/Available%20Types/SsrcGroup?ref=dev\">ntgcalls.SsrcGroup</a><code>]</code>",
+                "description": "SSRC groups the source sends, each with its semantics, like SIM for simulcast layers or FID for retransmissions."
               }
             ]
           }
@@ -19172,7 +19239,8 @@
             "title": "PARAMETERS",
             "items": [
               {
-                "name": "filters: Optional[<a href=\"https://pytgcalls.github.io/PyTgCalls/Filters?ref=dev\">Filters</a>]"
+                "name": "filters: Optional[<a href=\"https://pytgcalls.github.io/PyTgCalls/Filters?ref=dev\">Filters</a>]",
+                "description": "Filters an update has to pass to reach the handler; None passes every update."
               }
             ]
           },
