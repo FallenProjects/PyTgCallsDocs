@@ -1,6 +1,0 @@
-**
-!go.*
-!*.go
-!config
-!docs.json
-!internal

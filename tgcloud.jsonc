@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/@tgcloud/cli/schema/tgcloud.json",
+  "schedules": {
+    "sync-docs": {
+      "task": "syncDocs",
+      "cron": "0 */6 * * *"
+    }
+  }
+}

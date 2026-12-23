@@ -1,0 +1,14 @@
+{
+  "name": "pytgcalls-docs-bot",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@tgcloud/cli": "^0.3.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "deploy": "tgcloud push",
+    "status": "tgcloud status",
+    "run": "tgcloud run"
+  }
+}

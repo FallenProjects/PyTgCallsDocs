@@ -1,6 +1,6 @@
 .idea
 .env
-coolifymanager
-libtdjson.so.*
-database
-
+.tgcloud/
+node_modules/
+*.md
+docs/
