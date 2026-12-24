@@ -1,7 +1,5 @@
 package main
 
-//go:generate go run github.com/AshokShau/gotdbot/scripts/tools
-
 import (
 	"ashokshau/pytgdocs/internal/docs"
 	"bytes"

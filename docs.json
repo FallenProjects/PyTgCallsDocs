@@ -1095,7 +1095,7 @@
             "signature": "<code>ntg_result</code> <b>ntg_enable_glib_loop</b>()",
             "example": {
               "language": "c",
-              "code": "#include \"ntgcalls.h\"\n\nntg_result result = ntg_enable_glib_loop(\n    enable,\n);"
+              "code": "#include \"ntgcalls.h\"\n\nntg_result result = ntg_enable_glib_loop(\n    enable\n);"
             },
             "sections": [
               {
@@ -1136,22 +1136,10 @@
           "id": "java",
           "label": "Java",
           "content": {
-            "signature": "<code>static</code> <code>void</code> NTgCalls.<b>enableGlibLoop</b>()",
             "example": {
               "language": "java",
-              "code": "import io.github.pytgcalls.NTgCalls;\n\nNTgCalls.enableGlibLoop(\n    enable\n);"
-            },
-            "sections": [
-              {
-                "title": "PARAMETERS",
-                "items": [
-                  {
-                    "name": "<code>boolean</code> <b>enable</b>",
-                    "description": "Enable or disable the GLib main loop."
-                  }
-                ]
-              }
-            ]
+              "code": "// Not available on Android"
+            }
           }
         },
         {
@@ -16188,7 +16176,7 @@
       "title": "Quick Start",
       "library": "NTgCalls",
       "kind": "guide",
-      "description": "Welcome to this section, which is primarily intended for developers who are moderately experienced or seeking to perform a porting in their language using C bindings. If you are new to Python development, we strongly recommend using <a href=\"https://pytgcalls.github.io/PyTgCalls?ref=dev\">Py-TgCalls</a>. However, if you fall into the aforementioned categories, you can find an example of usage with the various porting below.<h2>Recommended Projects by the Community</h2>Looking for real-world implementations? Below is a selection of projects actively maintained and recommended by the community, all using NTgCalls/Py-TgCalls under the hood. These can be a great source of inspiration or even a solid starting point for your own project.<br><a href=\"https://github.com/AshokShau/TgMusicBot\">AshokShau/TgMusicBot</a><a href=\"https://github.com/foobar26/tg2sip\">foobar26/tg2sip</a><h2>Community and Official Libraries</h2>In the following section, we present a comprehensive catalog of libraries, thoughtfully crafted by the community and officially endorsed, all of which leverage the robust capabilities of NTgCalls.<br><a href=\"https://github.com/pytgcalls/pytgcalls\">pytgcalls/pytgcalls</a><a href=\"https://github.com/TakNone/phptgcalls\">TakNone/phptgcalls</a><a href=\"https://github.com/roj1512/ntgcalls_deno\">roj1512/ntgcalls_deno</a><a href=\"https://github.com/YouKnow-sys/ntgcalls-rs\">YouKnow-sys/ntgcalls-rs</a><h2>Enjoy the API</h2>What we&#39;ve just seen are simplified ports of NTgCalls. However, now let&#39;s delve deeper! In the upcoming pages, we&#39;ll explore NTgCalls in a step-by-step manner, covering how it functions, how to install it, and more. Are you feeling eager to continue? You can take a shortcut to the Call Methods section and return later to delve into more details.",
+      "description": "Welcome to this section, which is primarily intended for developers who are moderately experienced or seeking to perform a porting in their language using C bindings. If you are new to Python development, we strongly recommend using <a href=\"https://pytgcalls.github.io/PyTgCalls?ref=dev\">Py-TgCalls</a>. However, if you fall into the aforementioned categories, you can find an example of usage with the various porting below.<h2>Recommended Projects by the Community</h2>Looking for real-world implementations? Below is a selection of projects actively maintained and recommended by the community, all using NTgCalls/Py-TgCalls under the hood. These can be a great source of inspiration or even a solid starting point for your own project.<br><a href=\"https://github.com/AshokShau/TgMusicBot\">AshokShau/TgMusicBot</a><a href=\"https://github.com/foobar26/tg2sip\">foobar26/tg2sip</a><a href=\"https://github.com/TheTeamVivek/YukkiMusic\">TheTeamVivek/YukkiMusic</a><a href=\"https://github.com/superblesk/Telegram-Y\">superblesk/Telegram-Y</a><a href=\"https://github.com/pytgcalls/pyrotoscope\">pytgcalls/pyrotoscope</a><h2>Community and Official Libraries</h2>In the following section, we present a comprehensive catalog of libraries, thoughtfully crafted by the community and officially endorsed, all of which leverage the robust capabilities of NTgCalls.<br><a href=\"https://github.com/pytgcalls/pytgcalls\">pytgcalls/pytgcalls</a><a href=\"https://github.com/TakNone/phptgcalls\">TakNone/phptgcalls</a><a href=\"https://github.com/ankit-chaubey/tgcalls\">ankit-chaubey/tgcalls</a><a href=\"https://github.com/kotakbiasa/tgcalls-js\">kotakbiasa/tgcalls-js</a><h2>Enjoy the API</h2>What we&#39;ve just seen are simplified ports of NTgCalls. However, now let&#39;s delve deeper! In the upcoming pages, we&#39;ll explore NTgCalls in a step-by-step manner, covering how it functions, how to install it, and more. Are you feeling eager to continue? You can take a shortcut to the Call Methods section and return later to delve into more details.",
       "preview": "Welcome to this section, which is primarily intended for developers who are moderately experienced or seeking to perform a porting in their language using C bindings. If you are new to Python development, we strongly ...",
       "url": "https://pytgcalls.github.io/NTgCalls/Quick%20Start?ref=dev"
     },
@@ -19651,7 +19639,7 @@
       "title": "Install Guide",
       "library": "PyTgCalls",
       "kind": "guide",
-      "description": "Being a modern Python library, <b>Py-TgCalls</b> requires Python 3.10+ to be installed in your system. We recommend using the latest versions of both Python 3 and pip.<ul><li>Get Python 3 from the <a href=\"https://www.python.org/downloads/\">Python website</a> or use your package manager.</li> <li>Get pip by following the instructions <a href=\"https://pip.pypa.io/en/latest/installing/\">here</a>.</li></ul><blockquote><b>IMPORTANT</b><br>Py-TgCalls only supports <b>Python 3</b>, starting from version 3.10.</blockquote><hr/><h2>Install Py-TgCalls</h2>The easiest way to install and upgrade Py-TgCalls to its latest stable version is by using pip:<pre><code class=\"language-bash\">$ pip3 install -U py-tgcalls</code></pre><h2>Bleeding Edge</h2>Py-TgCalls is always evolving: although new releases on PyPI are only published when a significant number of changes are added, this doesn’t mean you can’t try new features right now! In case you’d like to try out the latest Py-TgCalls’ features, the <a href=\"https://github.com/pytgcalls/pytgcalls\">GitHub repo</a> is constantly updated with new changes; you can install the development version straight from the <code>master</code> branch using this command (note “master.zip” in the link):<pre><code class=\"language-bash\">$ pip3 install -U git+https://github.com/pytgcalls/pytgcalls</code></pre><h2>Verifying</h2>To verify that Py-TgCalls is correctly installed, open a Python shell and import it. If no errors show up you are good to go.<pre><code class=\"language-python\">&gt;&gt;&gt; import pytgcalls\n&gt;&gt;&gt; pytgcalls.__version__\n&#39;4.0.0b7&#39;</code></pre>",
+      "description": "Being a modern Python library, <b>Py-TgCalls</b> requires Python 3.10+ to be installed in your system. We recommend using the latest versions of both Python 3 and pip.<ul><li>Get Python 3 from the <a href=\"https://www.python.org/downloads/\">Python website</a> or use your package manager.</li> <li>Get pip by following the instructions <a href=\"https://pip.pypa.io/en/latest/installing/\">here</a>.</li></ul><blockquote><b>IMPORTANT</b><br>Py-TgCalls only supports <b>Python 3</b>, starting from version 3.10.</blockquote><hr/><h2>Install Py-TgCalls</h2>The easiest way to install and upgrade Py-TgCalls to its latest stable version is by using pip:<pre><code class=\"language-bash\">$ pip3 install -U py-tgcalls</code></pre><h2>Bleeding Edge</h2>Py-TgCalls is always evolving: although new releases on PyPI are only published when a significant number of changes are added, this doesn’t mean you can’t try new features right now! In case you’d like to try out the latest Py-TgCalls’ features, the <a href=\"https://github.com/pytgcalls/pytgcalls\">GitHub repo</a> is constantly updated with new changes; you can install the development version straight from the <code>master</code> branch using this command (note “master.zip” in the link):<pre><code class=\"language-bash\">$ pip3 install -U git+https://github.com/pytgcalls/pytgcalls</code></pre><h2>Verifying</h2>To verify that Py-TgCalls is correctly installed, open a Python shell and import it. If no errors show up you are good to go.<pre><code class=\"language-python\">&gt;&gt;&gt; import pytgcalls\n&gt;&gt;&gt; pytgcalls.__version__\n&#39;4.0.0rc1&#39;</code></pre>",
       "preview": "Being a modern Python library, Py-TgCalls requires Python 3.10+ to be installed in your system. We recommend using the latest versions of both Python 3 and pip.Get Python 3 from the Python website or use your package ...",
       "url": "https://pytgcalls.github.io/PyTgCalls/Install%20Guide?ref=dev",
       "content": {
